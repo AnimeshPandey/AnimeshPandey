@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 506 278" width="506" height="278" role="img">
+<title>Casebook cases by topic</title>
+<style>
+text{font-family:Georgia,'Times New Roman',serif}
+.n{font-size:17px;fill:#E6DED2}
+.l{font-size:17px;letter-spacing:.5px}
+@media (prefers-reduced-motion:no-preference){.b{animation:drop .6s cubic-bezier(.2,.8,.2,1) both}}
+@keyframes drop{from{opacity:0;transform:translateY(-14px)}}
+</style>
+<g class="b" style="animation-delay:0ms">
+<rect x="8" y="32" width="34" height="230" rx="2" fill="#9C4A2C"/>
+<rect x="8" y="42" width="34" height="3" fill="#FBF7F0" opacity=".35"/>
+<text x="25" y="24" text-anchor="middle" class="n">115</text>
+<text transform="translate(31 250) rotate(-90)" class="l" fill="#FBF7F0">Performance</text>
+</g>
+<g class="b" style="animation-delay:45ms">
+<rect x="46" y="75" width="34" height="187" rx="2" fill="#B9D6C9"/>
+<rect x="46" y="85" width="34" height="3" fill="#1F2A25" opacity=".35"/>
+<text x="63" y="67" text-anchor="middle" class="n">66</text>
+<text transform="translate(69 250) rotate(-90)" class="l" fill="#1F2A25">React</text>
+</g>
+<g class="b" style="animation-delay:90ms">
+<rect x="84" y="100" width="34" height="162" rx="2" fill="#7A6A5C"/>
+<rect x="84" y="110" width="34" height="3" fill="#F6F2EA" opacity=".35"/>
+<text x="101" y="92" text-anchor="middle" class="n">37</text>
+<text transform="translate(107 250) rotate(-90)" class="l" fill="#F6F2EA">Accessibility</text>
+</g>
+<g class="b" style="animation-delay:135ms">
+<rect x="122" y="100" width="34" height="162" rx="2" fill="#E4D5BB"/>
+<rect x="122" y="110" width="34" height="3" fill="#3A2D20" opacity=".35"/>
+<text x="139" y="92" text-anchor="middle" class="n">37</text>
+<text transform="translate(145 250) rotate(-90)" class="l" fill="#3A2D20">Network</text>
+</g>
+<g class="b" style="animation-delay:180ms">
+<rect x="160" y="104" width="34" height="158" rx="2" fill="#4F7A6C"/>
+<rect x="160" y="114" width="34" height="3" fill="#F6F2EA" opacity=".35"/>
+<text x="177" y="96" text-anchor="middle" class="n">32</text>
+<text transform="translate(183 250) rotate(-90)" class="l" fill="#F6F2EA">CSS</text>
+</g>
+<g class="b" style="animation-delay:225ms">
+<rect x="198" y="108" width="34" height="154" rx="2" fill="#9C4A2C"/>
+<rect x="198" y="118" width="34" height="3" fill="#FBF7F0" opacity=".35"/>
+<text x="215" y="100" text-anchor="middle" class="n">28</text>
+<text transform="translate(221 250) rotate(-90)" class="l" fill="#FBF7F0">JS &amp; TS</text>
+</g>
+<g class="b" style="animation-delay:270ms">
+<rect x="236" y="109" width="34" height="153" rx="2" fill="#B9D6C9"/>
+<rect x="236" y="119" width="34" height="3" fill="#1F2A25" opacity=".35"/>
+<text x="253" y="101" text-anchor="middle" class="n">27</text>
+<text transform="translate(259 250) rotate(-90)" class="l" fill="#1F2A25">State</text>
+</g>
+<g class="b" style="animation-delay:315ms">
+<rect x="274" y="109" width="34" height="153" rx="2" fill="#7A6A5C"/>
+<rect x="274" y="119" width="34" height="3" fill="#F6F2EA" opacity=".35"/>
+<text x="291" y="101" text-anchor="middle" class="n">27</text>
+<text transform="translate(297 250) rotate(-90)" class="l" fill="#F6F2EA">Testing</text>
+</g>
+<g class="b" style="animation-delay:360ms">
+<rect x="312" y="120" width="34" height="142" rx="2" fill="#E4D5BB"/>
+<rect x="312" y="130" width="34" height="3" fill="#3A2D20" opacity=".35"/>
+<text x="329" y="112" text-anchor="middle" class="n">14</text>
+<text transform="translate(335 250) rotate(-90)" class="l" fill="#3A2D20">Tooling</text>
+</g>
+<g class="b" style="animation-delay:405ms">
+<rect x="350" y="126" width="34" height="136" rx="2" fill="#4F7A6C"/>
+<rect x="350" y="136" width="34" height="3" fill="#F6F2EA" opacity=".35"/>
+<text x="367" y="118" text-anchor="middle" class="n">7</text>
+<text transform="translate(373 250) rotate(-90)" class="l" fill="#F6F2EA">Motion</text>
+</g>
+<g class="b" style="animation-delay:450ms">
+<rect x="388" y="126" width="34" height="136" rx="2" fill="#9C4A2C"/>
+<rect x="388" y="136" width="34" height="3" fill="#FBF7F0" opacity=".35"/>
+<text x="405" y="118" text-anchor="middle" class="n">7</text>
+<text transform="translate(411 250) rotate(-90)" class="l" fill="#FBF7F0">Security</text>
+</g>
+<g class="b" style="animation-delay:495ms">
+<rect x="426" y="128" width="34" height="134" rx="2" fill="#B9D6C9"/>
+<rect x="426" y="138" width="34" height="3" fill="#1F2A25" opacity=".35"/>
+<text x="443" y="120" text-anchor="middle" class="n">5</text>
+<text transform="translate(449 250) rotate(-90)" class="l" fill="#1F2A25">UX</text>
+</g>
+<g class="b" style="animation-delay:540ms">
+<rect x="464" y="131" width="34" height="131" rx="2" fill="#7A6A5C"/>
+<rect x="464" y="141" width="34" height="3" fill="#F6F2EA" opacity=".35"/>
+<text x="481" y="123" text-anchor="middle" class="n">1</text>
+<text transform="translate(487 250) rotate(-90)" class="l" fill="#F6F2EA">AI UI</text>
+</g>
+<rect x="0" y="262" width="506" height="10" rx="2" fill="#5A4E44"/>
+</svg>

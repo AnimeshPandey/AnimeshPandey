@@ -1,13 +1,43 @@
-<!-- The Latest block and both counts are rewritten daily by .github/workflows/update-readme.yml. -->
+<!-- Text between the marker comments is rewritten every morning by .github/workflows/update-readme.yml. -->
 
 # Animesh Pandey
 
-I ship interfaces that survive real data: marketing-measurement dashboards, microfrontend platforms and agentic AI products, for 7+ years. Senior Frontend Engineer in Bangalore, India.
+Senior frontend engineer in Bangalore. Since 2019 I've built interfaces that have to hold up under real data: marketing-measurement dashboards, a microfrontend platform with 50k+ daily users, and agentic AI products. When a bug teaches me something, it becomes a case in [The Frontend Casebook](https://frontendcasebook.com), with a demo you can break and then fix.
 
-- **[The Frontend Casebook](https://frontendcasebook.com)**: <!-- cases -->235<!-- /cases --> interactive case studies on frontend craft, from tap-target sizing to React key identity.
-- **[casebook-plugins](https://github.com/frontendcasebook/casebook-plugins)**: Claude Code plugins built from the cases: a frontend code review, a debugging coach and a mock system design interview. The lint rules ship on npm as [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin).
-- **[frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery)**: an open book on frontend system design, <!-- chapters -->143<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
-- **[anmshpndy.com](https://anmshpndy.com)**: my portfolio. Hiring? The [60-second brief](https://anmshpndy.com/?brief=1) is the short version and the [resume](https://anmshpndy.com/resume.pdf) the long one.
+## Today's bug
+
+<!-- symptom -->
+> The page freezes when exporting a large CSV
+
+<details>
+<summary>What's going on?</summary>
+
+Why building a 250,000-row CSV as one synchronous string-concatenation pass locks up the entire tab for seconds, and how moving the serialization into a Web Worker with progress reporting keeps the UI alive the whole time.
+
+Read the case and try both demos: **[Million-Row Export Without Freezing Chrome](https://frontendcasebook.com/csv-export-main-thread/)**
+
+</details>
+<!-- /symptom -->
+
+<sub>A different case each morning. Guess the cause before you open it.</sub>
+
+## The shelf
+
+<!-- shelf -->
+<a href="https://frontendcasebook.com/cases/"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="img/shelf-dark.svg">
+<img src="img/shelf-light.svg" width="480" alt="Bookshelf chart of Casebook topics. Performance 115, React 66, Accessibility 37, Network 37, CSS 32, JS &amp; TS 28, State 27, Testing 27, Tooling 14, Motion 7, Security 7, UX 5, AI UI 1.">
+</picture></a>
+<!-- /shelf -->
+
+<!-- cases -->235<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
+
+## What I make
+
+- [The Frontend Casebook](https://frontendcasebook.com): interactive case studies on frontend craft, from tap-target sizing to React key identity. Each one reads at junior, mid or staff depth.
+- [casebook-plugins](https://github.com/frontendcasebook/casebook-plugins): Claude Code plugins built from the cases, namely a frontend code review, a debugging coach and a mock system design interview. The lint rules ship on npm as [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin).
+- [frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery): an open book on frontend system design, <!-- chapters -->143<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
+- [anmshpndy.com](https://anmshpndy.com): my portfolio. If you're hiring, the [60-second brief](https://anmshpndy.com/?brief=1) is the short version and the [resume](https://anmshpndy.com/resume.pdf) the long one.
 
 ## Latest
 
@@ -33,8 +63,6 @@ I ship interfaces that survive real data: marketing-measurement dashboards, micr
 - **Tekion** (2021 to 2025). A microfrontend platform on Webpack Module Federation for 50k+ daily users, with 10+ modules each owned by its own team, and the shared component library.
 - **Vassar Labs** (2019 to 2021). GovTech dashboards for Kerala-WRIS, the statewide water resource system.
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,typescript,nextjs,nodejs,graphql,webpack,playwright,tailwind,git,docker&perline=10" alt="React, TypeScript, Next.js, Node.js, GraphQL, webpack, Playwright, Tailwind CSS, Git, Docker" /></a>
-
 <details>
 <summary>Easter eggs on the portfolio</summary>
 
@@ -45,4 +73,4 @@ I ship interfaces that survive real data: marketing-measurement dashboards, micr
 
 </details>
 
-[LinkedIn](https://www.linkedin.com/in/pandeyanimesh) · [Email](mailto:animeshpandey1909@gmail.com) · [Newsletter](https://frontendcasebook.com/links/) · [Casebook on Instagram](https://www.instagram.com/frontendcasebook/) · [Portfolio source](https://github.com/AnimeshPandey/AnimeshPandey.github.io)
+[frontendcasebook.com](https://frontendcasebook.com) · [X](https://x.com/anmshpndy) · [LinkedIn](https://www.linkedin.com/in/pandeyanimesh) · [Instagram](https://www.instagram.com/frontendcasebook/) · [Newsletter](https://frontendcasebook.com/links/) · [Portfolio source](https://github.com/AnimeshPandey/AnimeshPandey.github.io)
