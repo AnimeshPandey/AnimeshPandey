@@ -24,10 +24,12 @@ Read the case and try both demos: **[Million-Row Export Without Freezing Chrome]
 ## The shelf
 
 <!-- shelf -->
-<a href="https://frontendcasebook.com/cases/"><picture>
+<a href="https://frontendcasebook.com/cases/">
+<picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/AnimeshPandey/AnimeshPandey/raw/main/img/shelf-dark.svg">
 <img src="https://github.com/AnimeshPandey/AnimeshPandey/raw/main/img/shelf-light.svg" width="480" alt="Bookshelf chart of Casebook topics. Performance 115, React 66, Accessibility 37, Network 37, CSS 32, JS &amp; TS 28, State 27, Testing 27, Tooling 14, Motion 7, Security 7, UX 5, AI UI 1.">
-</picture></a>
+</picture>
+</a>
 <!-- /shelf -->
 
 <!-- cases -->235<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
@@ -73,4 +75,4 @@ Read the case and try both demos: **[Million-Row Export Without Freezing Chrome]
 
 </details>
 
-[frontendcasebook.com](https://frontendcasebook.com) · [X](https://x.com/anmshpndy) · [LinkedIn](https://www.linkedin.com/in/pandeyanimesh) · [Instagram](https://www.instagram.com/frontendcasebook/) · [Newsletter](https://frontendcasebook.com/links/) · [Portfolio source](https://github.com/AnimeshPandey/AnimeshPandey.github.io)
+Elsewhere: [frontendcasebook.com](https://frontendcasebook.com), [X](https://x.com/anmshpndy), [LinkedIn](https://www.linkedin.com/in/pandeyanimesh), the Casebook on [Instagram](https://www.instagram.com/frontendcasebook/), the [newsletter](https://frontendcasebook.com/links/) and the [portfolio source](https://github.com/AnimeshPandey/AnimeshPandey.github.io).
