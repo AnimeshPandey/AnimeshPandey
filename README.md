@@ -36,7 +36,8 @@ The Casebook has <!-- cases -->235<!-- /cases --> cases so far. A taller spine m
 ## What I make
 
 - [The Frontend Casebook](https://frontendcasebook.com): interactive case studies on frontend craft, from tap-target sizing to React key identity. Each one reads at junior, mid or staff depth.
-- [casebook-plugins](https://github.com/frontendcasebook/casebook-plugins): Claude Code plugins built from the cases, namely a frontend code review, a debugging coach and a mock system design interview. The lint rules ship on npm as [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin).
+- [casebook-plugins](https://github.com/frontendcasebook/casebook-plugins): Claude Code plugins built from the cases: a frontend code review, a debugging coach, a lint hook and a mock system design interview. `casebook` is in Claude's plugin directory.
+- npm tools from the cases, each finding linked to its case: [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin) (ESLint and Stylelint rules), [`@frontendcasebook/explain`](https://www.npmjs.com/package/@frontendcasebook/explain) (explains Lighthouse, axe, HAR, header, bundle and trace files) and [`@frontendcasebook/vitest-env-audit`](https://www.npmjs.com/package/@frontendcasebook/vitest-env-audit) (finds the Vitest files that never needed a DOM). All of them are on [frontendcasebook.com/open-source](https://frontendcasebook.com/open-source/).
 - [frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery): an open book on frontend system design, <!-- chapters -->143<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
 - [anmshpndy.com](https://anmshpndy.com): my portfolio. If you're hiring, the [60-second brief](https://anmshpndy.com/?brief=1) is the short version and the [resume](https://anmshpndy.com/resume.pdf) the long one.
 
