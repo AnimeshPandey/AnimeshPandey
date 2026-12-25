@@ -141,10 +141,12 @@ ${books}
 }
 
 for (const theme of Object.keys(THEMES)) writeFileSync(new URL(`../img/shelf-${theme}.svg`, import.meta.url), shelfSvg(theme));
+// GitHub leaves a relative srcset unrewritten, so both sources are absolute.
+const RAW = 'https://github.com/AnimeshPandey/AnimeshPandey/raw/main/img';
 const alt = `Bookshelf chart of Casebook topics. ${shelf.map((b) => `${b.name} ${b.count}`).join(', ')}.`;
 const picture = `<a href="https://frontendcasebook.com/cases/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="img/shelf-dark.svg">
-<img src="img/shelf-light.svg" width="480" alt="${escapeXml(alt)}">
+<source media="(prefers-color-scheme: dark)" srcset="${RAW}/shelf-dark.svg">
+<img src="${RAW}/shelf-light.svg" width="480" alt="${escapeXml(alt)}">
 </picture></a>`;
 
 let md = readFileSync(README, 'utf8');

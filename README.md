@@ -25,8 +25,8 @@ Read the case and try both demos: **[Million-Row Export Without Freezing Chrome]
 
 <!-- shelf -->
 <a href="https://frontendcasebook.com/cases/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="img/shelf-dark.svg">
-<img src="img/shelf-light.svg" width="480" alt="Bookshelf chart of Casebook topics. Performance 115, React 66, Accessibility 37, Network 37, CSS 32, JS &amp; TS 28, State 27, Testing 27, Tooling 14, Motion 7, Security 7, UX 5, AI UI 1.">
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/AnimeshPandey/AnimeshPandey/raw/main/img/shelf-dark.svg">
+<img src="https://github.com/AnimeshPandey/AnimeshPandey/raw/main/img/shelf-light.svg" width="480" alt="Bookshelf chart of Casebook topics. Performance 115, React 66, Accessibility 37, Network 37, CSS 32, JS &amp; TS 28, State 27, Testing 27, Tooling 14, Motion 7, Security 7, UX 5, AI UI 1.">
 </picture></a>
 <!-- /shelf -->
 
