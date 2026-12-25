@@ -109,28 +109,28 @@ const THEMES = {
 
 function shelfSvg(theme) {
   const t = THEMES[theme];
-  const w = 34, gap = 4, floor = 262, max = shelf[0].count;
+  const w = 34, gap = 4, floor = 292, max = shelf[0].count;
   const width = shelf.length * (w + gap) - gap + 16;
   const books = shelf
     .map((b, i) => {
       let [fill, label] = SPINES[i % SPINES.length];
       if (t.swap && fill === '#2B2724') [fill, label] = t.swap;
-      const h = Math.round(130 + 100 * (b.count / max));
+      const h = Math.round(160 + 100 * (b.count / max));
       const x = 8 + i * (w + gap), y = floor - h, cx = x + w / 2;
       return `<g class="b" style="animation-delay:${i * 45}ms">
 <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="${fill}"/>
-<rect x="${x}" y="${y + 10}" width="${w}" height="3" fill="${label}" opacity=".35"/>
-<text x="${cx}" y="${y - 8}" text-anchor="middle" class="n">${b.count}</text>
-<text transform="translate(${cx + 6} ${floor - 12}) rotate(-90)" class="l" fill="${label}">${escapeXml(b.name)}</text>
+<rect x="${x}" y="${y + 12}" width="${w}" height="3" fill="${label}" opacity=".35"/>
+<text x="${cx}" y="${y - 9}" text-anchor="middle" class="n">${b.count}</text>
+<text transform="translate(${cx + 8} ${floor - 12}) rotate(-90)" class="l" fill="${label}">${escapeXml(b.name)}</text>
 </g>`;
     })
     .join('\n');
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 278" width="${width}" height="278" role="img">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 308" width="${width}" height="308" role="img">
 <title>Casebook cases by topic</title>
 <style>
 text{font-family:Georgia,'Times New Roman',serif}
-.n{font-size:17px;fill:${t.ink}}
-.l{font-size:17px;letter-spacing:.5px}
+.n{font-size:22px;fill:${t.ink}}
+.l{font-size:22px;letter-spacing:.5px}
 @media (prefers-reduced-motion:no-preference){.b{animation:drop .6s cubic-bezier(.2,.8,.2,1) both}}
 @keyframes drop{from{opacity:0;transform:translateY(-14px)}}
 </style>
