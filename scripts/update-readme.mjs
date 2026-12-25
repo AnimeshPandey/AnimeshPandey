@@ -149,8 +149,7 @@ const picture = `<a href="https://frontendcasebook.com/cases/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="${RAW}/shelf-dark.svg">
 <img src="${RAW}/shelf-light.svg" width="480" alt="${escapeXml(alt)}">
-</picture>
-</a>`;
+</picture></a>`;
 
 let md = readFileSync(README, 'utf8');
 for (const [name, value, block] of [
