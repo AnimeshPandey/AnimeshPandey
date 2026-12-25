@@ -4,8 +4,9 @@
 
 I ship interfaces that survive real data: marketing-measurement dashboards, microfrontend platforms and agentic AI products, for 7+ years. Senior Frontend Engineer in Bangalore, India.
 
-- **[The Frontend Casebook](https://frontendcasebook.com)**: <!-- cases -->31<!-- /cases --> interactive case studies on frontend craft, from tap-target sizing to React key identity.
-- **[frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery)**: an open book on frontend system design, <!-- chapters -->127<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
+- **[The Frontend Casebook](https://frontendcasebook.com)**: <!-- cases -->235<!-- /cases --> interactive case studies on frontend craft, from tap-target sizing to React key identity.
+- **[casebook-plugins](https://github.com/frontendcasebook/casebook-plugins)**: Claude Code plugins built from the cases: a frontend code review, a debugging coach and a mock system design interview. The lint rules ship on npm as [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin).
+- **[frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery)**: an open book on frontend system design, <!-- chapters -->143<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
 - **[anmshpndy.com](https://anmshpndy.com)**: my portfolio. Hiring? The [60-second brief](https://anmshpndy.com/?brief=1) is the short version and the [resume](https://anmshpndy.com/resume.pdf) the long one.
 
 ## Latest
@@ -13,17 +14,17 @@ I ship interfaces that survive real data: marketing-measurement dashboards, micr
 <!-- latest -->
 **New on The Frontend Casebook**
 
-- [Fitts's Law and Tap Target Sizing](https://frontendcasebook.com/fitts-law-touch-targets/)
-- [Hick's Law: Why More Nav Items Slow Users Down](https://frontendcasebook.com/hicks-law-navigation-count/)
-- [Miller's Rule: Chunking Long Forms](https://frontendcasebook.com/miller-chunking-forms/)
-- [The 400ms Rule: Doherty Threshold](https://frontendcasebook.com/doherty-threshold-input-latency/)
-- [Gestalt: Spacing Is Syntax](https://frontendcasebook.com/gestalt-spacing-as-syntax/)
+- [Invalidate by Tag After a Mutation](https://frontendcasebook.com/query-invalidation-tags/)
+- [I built the same error framework twice](https://frontendcasebook.com/writing/error-framework-twice/)
+- [Where 25 minutes of CI went](https://frontendcasebook.com/writing/ci-time/)
+- [Our bundle budget passed at 517 kB](https://frontendcasebook.com/writing/bundle-budget/)
+- [Testing layout by measuring it in a real browser](https://frontendcasebook.com/writing/layout-tests/)
 
 **Writing**
 
+- [Redesign 2026: before and after](https://anmshpndy.com/redesign-2026/)
 - [Streaming Agent UI Without the Chatbot Clipart](https://anmshpndy.com/streaming-agent-ui-without-chatbot-clipart/)
 - [Fundamentals of Functional JavaScript](https://anmshpndy.com/fundamentals-of-functional-javascript/)
-- [How Well Do You Know "this"?](https://anmshpndy.com/how-well-do-you-know-this/)
 <!-- /latest -->
 
 ## Work
@@ -44,4 +45,4 @@ I ship interfaces that survive real data: marketing-measurement dashboards, micr
 
 </details>
 
-[LinkedIn](https://www.linkedin.com/in/pandeyanimesh) · [Email](mailto:animeshpandey1909@gmail.com) · [Newsletter](https://frontendcasebook.com/links/) · [Portfolio source](https://github.com/AnimeshPandey/AnimeshPandey.github.io)
+[LinkedIn](https://www.linkedin.com/in/pandeyanimesh) · [Email](mailto:animeshpandey1909@gmail.com) · [Newsletter](https://frontendcasebook.com/links/) · [Casebook on Instagram](https://www.instagram.com/frontendcasebook/) · [Portfolio source](https://github.com/AnimeshPandey/AnimeshPandey.github.io)
