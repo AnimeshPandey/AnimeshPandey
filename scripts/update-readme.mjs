@@ -16,10 +16,10 @@ const feed = await (await get('https://frontendcasebook.com/feed.json')).json();
 const stats = await (await get('https://frontendcasebook.com/casebook-stats.json')).json();
 const rss = await (await get('https://anmshpndy.com/feed.xml')).text();
 const auth = process.env.GITHUB_TOKEN ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {};
-const book = await (await get('https://api.github.com/repos/AnimeshPandey/frontend-design-mastery/contents', auth)).json();
+const book = await (await get('https://api.github.com/repos/AnimeshPandey/frontend-design-mastery/git/trees/HEAD?recursive=1', auth)).json();
 
 const cases = stats.liveCases;
-const chapters = book.filter((e) => e.type === 'dir' && /^\d+-/.test(e.name)).length;
+const chapters = book.tree.filter((e) => e.type === 'tree' && /^chapters\/part-[^/]+\/\d+-[^/]+$/.test(e.path)).length;
 const posts = [...rss.matchAll(/<item>\s*<title>([^<]+)<\/title>\s*<link>([^<]+)<\/link>/g)];
 if (!(cases > 0) || !(chapters > 0) || !feed.items?.length || !posts.length) {
   throw new Error(`refusing to write: cases=${cases} chapters=${chapters} feed=${feed.items?.length} posts=${posts.length}`);
