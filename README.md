@@ -68,10 +68,12 @@ The Casebook has <!-- cases -->235<!-- /cases --> cases so far. A taller spine m
 <details>
 <summary>Easter eggs on the portfolio</summary>
 
-- Press <kbd>?</kbd> on a desktop for the skills constellation.
-- Type <code>hire</code> anywhere to jump to contact.
-- On a phone, tap my name under the headline for a career snapshot.
-- Change the theme five times quickly.
+- Press <kbd>?</kbd> for the full list. On a phone, its buttons run them.
+- Type <code>koi</code> and the pond spells my initials.
+- Type <code>casey</code> and Casey walks by.
+- Type <code>xray</code> to see the layout. <kbd>Esc</kbd> leaves.
+- Type <code>hire</code> to jump to contact.
+- Wait by the pond for paper boats, a dragonfly and Casey fishing.
 
 </details>
 
