@@ -7,14 +7,14 @@ Senior frontend engineer in Bangalore. Since 2019 I've built interfaces that hav
 ## Today's bug
 
 <!-- symptom -->
-> The page freezes when exporting a large CSV
+> The webpack dev server takes 30 seconds to start
 
 <details>
 <summary>What's going on?</summary>
 
-Why building a 250,000-row CSV as one synchronous string-concatenation pass locks up the entire tab for seconds, and how moving the serialization into a Web Worker with progress reporting keeps the UI alive the whole time.
+esbuild's dramatically faster dev rebuilds aren't just "esbuild is faster": a native-compiled, few-pass, parallel architecture beats webpack's JS-based loader chain, with real tradeoffs in plugin maturity that are worth knowing before switching.
 
-Read the case and try both demos: **[Million-Row Export Without Freezing Chrome](https://frontendcasebook.com/csv-export-main-thread/)**
+Read the case and try both demos: **[esbuild vs webpack for Dev Speed](https://frontendcasebook.com/esbuild-vs-webpack-dev/)**
 
 </details>
 <!-- /symptom -->
@@ -46,11 +46,11 @@ The Casebook has <!-- cases -->235<!-- /cases --> cases so far. A taller spine m
 <!-- latest -->
 **New on The Frontend Casebook**
 
+- [Your users are running last week's frontend](https://frontendcasebook.com/writing/stale-tabs/)
 - [Invalidate by Tag After a Mutation](https://frontendcasebook.com/query-invalidation-tags/)
 - [I built the same error framework twice](https://frontendcasebook.com/writing/error-framework-twice/)
 - [Where 25 minutes of CI went](https://frontendcasebook.com/writing/ci-time/)
 - [Our bundle budget passed at 517 kB](https://frontendcasebook.com/writing/bundle-budget/)
-- [Testing layout by measuring it in a real browser](https://frontendcasebook.com/writing/layout-tests/)
 
 **Writing**
 
