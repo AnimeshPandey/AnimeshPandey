@@ -7,14 +7,14 @@ Senior frontend engineer in Bangalore. Since 2019 I've built interfaces that hav
 ## Today's bug
 
 <!-- symptom -->
-> A password manager fills the old password into the new password field
+> App spins forever after a release until tabs are closed
 
 <details>
 <summary>What's going on?</summary>
 
-Without an autocomplete value, password managers have to guess what a field is for, and they guess differently: see the exact token values that tell them.
+A new release asks for a newer IndexedDB version and spins forever behind an old tab. Close on versionchange and handle blocked.
 
-Read the case and try both demos: **[autocomplete for Password Managers](https://frontendcasebook.com/autocomplete-attributes/)**
+Read the case and try both demos: **[The Release That Waited for an Old Tab](https://frontendcasebook.com/the-release-that-waited-for-an-old-tab/)**
 
 </details>
 <!-- /symptom -->
@@ -31,14 +31,14 @@ Read the case and try both demos: **[autocomplete for Password Managers](https:/
 </picture></a>
 <!-- /shelf -->
 
-The Casebook has <!-- cases -->307<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
+The Casebook has <!-- cases -->335<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
 
 ## What I make
 
 - [The Frontend Casebook](https://frontendcasebook.com): interactive case studies on frontend craft, from tap-target sizing to React key identity. Each one reads at junior, mid or staff depth.
 - [casebook-plugins](https://github.com/frontendcasebook/casebook-plugins): Claude Code plugins built from the cases: a frontend code review, a debugging coach, a lint hook, a mock system design interview and a report explainer. `casebook`, `casebook-interview` and `casebook-explain` are in Claude's plugin directory.
 - npm tools from the cases, each finding linked to its case: [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin) (ESLint and Stylelint rules), [`@frontendcasebook/explain`](https://www.npmjs.com/package/@frontendcasebook/explain) (explains Lighthouse, axe, HAR, header, bundle and trace files), [`@frontendcasebook/vitest-env-audit`](https://www.npmjs.com/package/@frontendcasebook/vitest-env-audit) (finds the Vitest files that never needed a DOM), [`@frontendcasebook/layout-lint`](https://www.npmjs.com/package/@frontendcasebook/layout-lint) (layouts that break on worst-case data), [`@frontendcasebook/support-claims`](https://www.npmjs.com/package/@frontendcasebook/support-claims) (stale browser-support claims in docs), [`@frontendcasebook/truncated`](https://www.npmjs.com/package/@frontendcasebook/truncated) (full-text tooltips only for clipped labels) and [`@frontendcasebook/pr-shots`](https://www.npmjs.com/package/@frontendcasebook/pr-shots) (before and after screenshots for a pull request). All of them are on [frontendcasebook.com/open-source](https://frontendcasebook.com/open-source/).
-- [frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery): an open book on frontend system design, <!-- chapters -->172<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
+- [frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery): an open book on frontend system design, <!-- chapters -->182<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
 - [anmshpndy.com](https://anmshpndy.com): my portfolio. If you're hiring, the [60-second brief](https://anmshpndy.com/?brief=1) is the short version and the [resume](https://anmshpndy.com/resume.pdf) the long one.
 
 ## Latest
@@ -46,11 +46,11 @@ The Casebook has <!-- cases -->307<!-- /cases --> cases so far. A taller spine m
 <!-- latest -->
 **New on The Frontend Casebook**
 
-- [The Second Call Nobody Answered](https://frontendcasebook.com/the-second-call-nobody-answered/)
-- [The Release That Waited for an Old Tab](https://frontendcasebook.com/the-release-that-waited-for-an-old-tab/)
-- [The Pool That Ran Dry](https://frontendcasebook.com/the-pool-that-ran-dry/)
-- [The Message That Stopped The Queue](https://frontendcasebook.com/the-message-that-stopped-the-queue/)
-- [The Column Renamed Mid Deploy](https://frontendcasebook.com/the-column-renamed-mid-deploy/)
+- [The Photo That Opened Instead Of Saving](https://frontendcasebook.com/the-photo-that-opened-instead-of-saving/)
+- [The Export That One Logo Broke](https://frontendcasebook.com/the-export-that-one-logo-broke/)
+- [The First Words That Vanished](https://frontendcasebook.com/the-first-words-that-vanished/)
+- [The Preloads Nobody Pointed At](https://frontendcasebook.com/the-preloads-nobody-pointed-at/)
+- [The Desk Map With No Desks](https://frontendcasebook.com/the-desk-map-with-no-desks/)
 
 **Writing**
 
