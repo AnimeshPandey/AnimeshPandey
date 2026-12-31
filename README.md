@@ -7,14 +7,14 @@ Senior frontend engineer in Bangalore. Since 2019 I've built interfaces that hav
 ## Today's bug
 
 <!-- symptom -->
-> Error message: QuotaExceededError
+> An AI chat reply runs a script from quoted user text
 
 <details>
 <summary>What's going on?</summary>
 
-An autosave that writes to localStorage on every keystroke works fine in testing, then throws an uncaught QuotaExceededError in production once a user's history piles up, and localStorage isn't cleared the way most users expect either.
+Why piping an LLM's markdown reply through a markdown-to-HTML converter and dangerouslySetInnerHTML is a real XSS vector, and how sanitizing the resulting HTML before render closes it without losing formatting.
 
-Read the case and try both demos: **[localStorage Quota and Privacy](https://frontendcasebook.com/local-storage-quota/)**
+Read the case and try both demos: **[Rendering Model Markdown Safely in React](https://frontendcasebook.com/markdown-render-sanitize/)**
 
 </details>
 <!-- /symptom -->
@@ -31,14 +31,14 @@ Read the case and try both demos: **[localStorage Quota and Privacy](https://fro
 </picture></a>
 <!-- /shelf -->
 
-The Casebook has <!-- cases -->381<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
+The Casebook has <!-- cases -->395<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
 
 ## What I make
 
 - [The Frontend Casebook](https://frontendcasebook.com): interactive case studies on frontend craft, from tap-target sizing to React key identity. Each one reads at junior, mid or staff depth.
 - [casebook-plugins](https://github.com/frontendcasebook/casebook-plugins): Claude Code plugins built from the cases: a frontend code review, a debugging coach, a lint hook, a mock system design interview and a report explainer. `casebook`, `casebook-interview` and `casebook-explain` are in Claude's plugin directory.
 - npm tools from the cases, each finding linked to its case: [`@frontendcasebook/eslint-plugin`](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin) (ESLint and Stylelint rules), [`@frontendcasebook/explain`](https://www.npmjs.com/package/@frontendcasebook/explain) (explains Lighthouse, axe, HAR, header, bundle and trace files), [`@frontendcasebook/vitest-env-audit`](https://www.npmjs.com/package/@frontendcasebook/vitest-env-audit) (finds the Vitest files that never needed a DOM), [`@frontendcasebook/layout-lint`](https://www.npmjs.com/package/@frontendcasebook/layout-lint) (layouts that break on worst-case data), [`@frontendcasebook/support-claims`](https://www.npmjs.com/package/@frontendcasebook/support-claims) (stale browser-support claims in docs), [`@frontendcasebook/truncated`](https://www.npmjs.com/package/@frontendcasebook/truncated) (full-text tooltips only for clipped labels) and [`@frontendcasebook/pr-shots`](https://www.npmjs.com/package/@frontendcasebook/pr-shots) (before and after screenshots for a pull request). All of them are on [frontendcasebook.com/open-source](https://frontendcasebook.com/open-source/).
-- [frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery): an open book on frontend system design, <!-- chapters -->189<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
+- [frontend-design-mastery](https://github.com/AnimeshPandey/frontend-design-mastery): an open book on frontend system design, <!-- chapters -->190<!-- /chapters --> chapters of runnable TypeScript demos, challenges and interview mocks.
 - [anmshpndy.com](https://anmshpndy.com): my portfolio. If you're hiring, the [60-second brief](https://anmshpndy.com/?brief=1) is the short version and the [resume](https://anmshpndy.com/resume.pdf) the long one.
 
 ## Latest
@@ -46,11 +46,11 @@ The Casebook has <!-- cases -->381<!-- /cases --> cases so far. A taller spine m
 <!-- latest -->
 **New on The Frontend Casebook**
 
-- [The Box That Lost Letters](https://frontendcasebook.com/the-box-that-lost-letters/)
-- [The Thumbnails That Downloaded the Poster](https://frontendcasebook.com/the-thumbnails-that-downloaded-the-poster/)
-- [The Panel That Just Appeared](https://frontendcasebook.com/the-panel-that-just-appeared/)
-- [The Debounce That Never Waited](https://frontendcasebook.com/the-debounce-that-never-waited/)
-- [The Display Name That Ran as Code](https://frontendcasebook.com/the-display-name-that-ran-as-code/)
+- [The first search at the customer](https://frontendcasebook.com/the-first-search-at-the-customer/)
+- [The Policy That Was Deleted](https://frontendcasebook.com/the-policy-that-was-deleted/)
+- [Every Customer, Twice](https://frontendcasebook.com/every-customer-twice/)
+- [The List That Preloaded Every Row You Scrolled Past](https://frontendcasebook.com/the-list-that-preloaded-every-row-you-scrolled-past/)
+- [The Newer Address That Lost](https://frontendcasebook.com/the-newer-address-that-lost/)
 
 **Writing**
 
