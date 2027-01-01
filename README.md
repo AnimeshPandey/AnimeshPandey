@@ -7,14 +7,14 @@ Senior frontend engineer in Bangalore. Since 2019 I've built interfaces that hav
 ## Today's bug
 
 <!-- symptom -->
-> An AI chat reply runs a script from quoted user text
+> Adding 'use client' to a page made its JavaScript bundle much larger
 
 <details>
 <summary>What's going on?</summary>
 
-Why piping an LLM's markdown reply through a markdown-to-HTML converter and dangerouslySetInnerHTML is a real XSS vector, and how sanitizing the resulting HTML before render closes it without losing formatting.
+Adding 'use client' to a Next.js page so one like button could use state turned the whole page into client code, shipping a markdown parser and a syntax highlighter to every reader. Moving the directive to the two interactive components kept the libraries on the server and cut client JavaScript from 125 KB to 5 KB.
 
-Read the case and try both demos: **[Rendering Model Markdown Safely in React](https://frontendcasebook.com/markdown-render-sanitize/)**
+Read the case and try both demos: **[Server vs Client Component Boundary](https://frontendcasebook.com/server-components-boundary/)**
 
 </details>
 <!-- /symptom -->
