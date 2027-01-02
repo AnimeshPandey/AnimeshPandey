@@ -7,14 +7,14 @@ Senior frontend engineer in Bangalore. Since 2019 I've built interfaces that hav
 ## Today's bug
 
 <!-- symptom -->
-> Adding 'use client' to a page made its JavaScript bundle much larger
+> A screen reader reads an image's file name aloud
 
 <details>
 <summary>What's going on?</summary>
 
-Adding 'use client' to a Next.js page so one like button could use state turned the whole page into client code, shipping a markdown parser and a syntax highlighter to every reader. Moving the directive to the two interactive components kept the libraries on the server and cut client JavaScript from 125 KB to 5 KB.
+The empty string in alt="" tells a screen reader to skip an image on purpose: a missing alt attribute means something else entirely, and the two get swapped constantly.
 
-Read the case and try both demos: **[Server vs Client Component Boundary](https://frontendcasebook.com/server-components-boundary/)**
+Read the case and try both demos: **[Alt Text vs Decorative Images](https://frontendcasebook.com/alt-text-decorative/)**
 
 </details>
 <!-- /symptom -->
@@ -31,7 +31,7 @@ Read the case and try both demos: **[Server vs Client Component Boundary](https:
 </picture></a>
 <!-- /shelf -->
 
-The Casebook has <!-- cases -->395<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
+The Casebook has <!-- cases -->396<!-- /cases --> cases so far. A taller spine means more cases on that topic, and most cases sit on more than one shelf.
 
 ## What I make
 
@@ -46,11 +46,11 @@ The Casebook has <!-- cases -->395<!-- /cases --> cases so far. A taller spine m
 <!-- latest -->
 **New on The Frontend Casebook**
 
+- [A Flaky Suite Fails Two Runs in Three](https://frontendcasebook.com/flaky-suite-quarantine/)
 - [The first search at the customer](https://frontendcasebook.com/the-first-search-at-the-customer/)
 - [The Policy That Was Deleted](https://frontendcasebook.com/the-policy-that-was-deleted/)
 - [Every Customer, Twice](https://frontendcasebook.com/every-customer-twice/)
 - [The List That Preloaded Every Row You Scrolled Past](https://frontendcasebook.com/the-list-that-preloaded-every-row-you-scrolled-past/)
-- [The Newer Address That Lost](https://frontendcasebook.com/the-newer-address-that-lost/)
 
 **Writing**
 
